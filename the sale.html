@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obrien Coins Shop</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0b0f1a;
+    color: white;
+}
+
+header {
+    background: #111827;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: #1f2937;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+button {
+    background: #22c55e;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #111827;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>⚽ eFootball Coins Shop</header>
+
+<div class="container">
+
+<div class="card">
+<img src="1q.png" alt="100coins"
+<h3>100 Coins</h3>
+<p>Price: 10 GHS</p>
+<button onclick="order('100 Coins')">Buy Now</button>
+</div>
+
+<div class="card">
+<h3>500 Coins</h3>
+<p>Price: 45 GHS</p>
+<button onclick="order('500 Coins')">Buy Now</button>
+</div>
+
+<div class="card">
+<h3>1000 Coins</h3>
+<p>Price: 85 GHS</p>
+<button onclick="order('1000 Coins')">Buy Now</button>
+</div>
+
+</div>
+
+<footer>
+Contact: 055XXXXXXX (WhatsApp)
+</footer>
+
+<script>
+function order(product) {
+    let phone = "23355XXXXXXX"; // replace with your number
+    let message = "Hello, I want to buy " + product;
+    let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+    window.location.href = url;
+}
+</script>
+
+</body>
+</html>
